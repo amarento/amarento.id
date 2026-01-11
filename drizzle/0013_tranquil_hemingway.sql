@@ -1,0 +1,1 @@
+ALTER TABLE "events_to_guests" ADD COLUMN "name_list" text;

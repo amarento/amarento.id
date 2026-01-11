@@ -1,0 +1,10 @@
+ Let's brainstorm together how we could handle this. Currently the flows is related to the client and not to the   
+    event or event to guests assignment. The flow should normally be valid for one or more events and only for        
+    certain client. If a client have 2 events and 10 geusts, 4 of the guest invited only to one of the events and the 
+     rest of the guests are invited to bith events, the flow for the first group of events would be different than    
+    the second group of the guests. Act as a senior solutions architect. What is the best way to handle this          
+    properly. 
+
+Please see the @src/db/schema.ts for the current database schema. In the current application, we don't have 
+invitation groups, but we have events_to_guests schema to assign guests to specific events. Do we have to create 
+the new invitation group or what should we do with the new information that you now have?  
